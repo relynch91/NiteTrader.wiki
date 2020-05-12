@@ -14,3 +14,4 @@
 - Users can compete against random stock picker (F500, F100 && Market)
 ### 7. ReadMe
 - Production ReadMe
+### 8. More features
