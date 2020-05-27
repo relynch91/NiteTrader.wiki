@@ -1,6 +1,6 @@
-### Database Stock Schema for stock api calls
-Alpha Advantage Quote Endpoint:
+### Database Schema for API Calls
 
+Alpha Advantage Quote Endpoint:
 {
 
     "_id": "5ebca0a9f3e535f4f625a820",
@@ -14,9 +14,7 @@ Alpha Advantage Quote Endpoint:
     "__v": 0
 }
 
-# Database Schema
-
-## **`users`**
+## AlphaAdvantage Quote Endpoint
 
 | column name   | data type     | details |
 | ------------- |:-------------:| -----:|
