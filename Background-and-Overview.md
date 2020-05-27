@@ -1,1 +1,0 @@
-The purpose of NiteTrader is to create an application simulator of the current stock market.  It allows users to buy and sell stocks using not a fake currency, and it follows the real world trends of stocks.  
