@@ -1,1 +1,1 @@
-Welcome to the NiteTrader wiki!
+Welcome to the NiteTrader wiki! The purpose of NiteTrader is to create an application simulator of the current stock market.  It allows users to buy and sell stocks using artificial money, and it follows the real world trends of stocks.  The user's portfolio will reflect real life situations of the market without the risk of losing capital.  It allows users to become familiar with the ups and downs of the stock market world. 
