@@ -78,3 +78,38 @@ API URL: https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=
         "5. volume": "180472"
     }
 }}
+
+***
+### Alpha Advantage Time Series Weekly
+API URL: https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=IBM&interval=5min&apikey=demo
+
+| column name   | data type     | details |
+| ------------- |:-------------:| -----:|
+| `Meta Data`| Object| not null|
+| `Time Series`| string| not null|
+| `Date`| string| not null |
+| `open`| float| not null|
+| `high`| integer | not null |
+| `low`| float | not null |
+| `close`| float | not null |
+| `volume`| integer | not null |
+| `created_at`| datetime | not null |
+| `updated_at`| datetime | not null |
+
+{
+    "Meta Data": {
+    "1. Information": "Weekly Prices (open, high, low, close) and Volumes",
+    "2. Symbol": "IBM",
+    "3. Last Refreshed": "2020-05-27",
+    "4. Time Zone": "US/Eastern"
+},
+    "Weekly Time Series": {
+      "2020-05-27": {
+      "1. open": "121.3000",
+      "2. high": "125.8300",
+      "3. low": "121.0101",
+      "4. close": "125.5400",
+      "5. volume": "11192599"
+      },
+    }
+}
