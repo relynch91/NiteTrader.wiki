@@ -1,6 +1,6 @@
-### Database Schema for API Calls
+# Database Schema for API Calls
 
-Alpha Advantage Quote Endpoint:
+### Alpha Advantage Quote Endpoint:
 {
 
     "_id": "5ebca0a9f3e535f4f625a820",
