@@ -1,5 +1,3 @@
-# Database Schema for API Calls
-
 ### Alpha Advantage Quote Endpoint:
 {
 
