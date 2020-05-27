@@ -20,10 +20,11 @@ Alpha Advantage Quote Endpoint:
 | ------------- |:-------------:| -----:|
 | `id` | integer| not null, primary key |
 | `symbol`| string| not null, indexed, unique|
-| `open`| string| not null, indexed, unique|
-| `low`| string| not null |
-| `price`| string| not null, indexed, unique|
-| `created_at`| datetime | not null |
-| `updated_at`| datetime | not null |
+| `open`| float| not null|
+| `low`| float| not null |
+| `price`| float| not null|
+| `volume`| integer | not null |
+| `change`| float | not null |
+| `changePercent'| float | not null |
 | `created_at`| datetime | not null |
 | `updated_at`| datetime | not null |
