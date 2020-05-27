@@ -18,7 +18,7 @@ Alpha Advantage Quote Endpoint:
 
 | column name   | data type     | details |
 | ------------- |:-------------:| -----:|
-| `id` | integer| not null, primary key |
+| `id` | string| not null, primary key |
 | `symbol`| string| not null, indexed, unique|
 | `open`| float| not null|
 | `low`| float| not null |
