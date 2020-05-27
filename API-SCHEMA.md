@@ -45,16 +45,18 @@ API URL: https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apik
 
 ***
 ### Alpha Advantage Time Series IntraDay
+API URL: https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=IBM&interval=5min&apikey=demo
+
 | column name   | data type     | details |
 | ------------- |:-------------:| -----:|
-| `id` | string| not null, primary key |
-| `symbol`| string| not null, indexed, unique|
+| `Meta Data`| Object| not null|
+| `Time Series`| string| not null|
+| `Date`| string| not null |
 | `open`| float| not null|
-| `low`| float| not null |
-| `price`| float| not null|
+| `high`| integer | not null |
+| `low`| float | not null |
+| `close`| float | not null |
 | `volume`| integer | not null |
-| `change`| float | not null |
-| `changePercent`| float | not null |
 | `created_at`| datetime | not null |
 | `updated_at`| datetime | not null |
 
