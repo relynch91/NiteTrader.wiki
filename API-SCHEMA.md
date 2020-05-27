@@ -14,7 +14,7 @@ Alpha Advantage Quote Endpoint:
     "__v": 0
 }
 
-## AlphaAdvantage Quote Endpoint
+### AlphaAdvantage Quote Endpoint
 
 | column name   | data type     | details |
 | ------------- |:-------------:| -----:|
