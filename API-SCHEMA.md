@@ -14,6 +14,21 @@ API URL: https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apik
     "__v": 0
 }
 
+{
+"Global Quote": {
+"01. symbol": "IBM",
+"02. open": "123.9400",
+"03. high": "125.8300",
+"04. low": "123.4700",
+"05. price": "125.5400",
+"06. volume": "5725163",
+"07. latest trading day": "2020-05-27",
+"08. previous close": "121.7600",
+"09. change": "3.7800",
+"10. change percent": "3.1045%"
+}
+}
+
 ### AlphaAdvantage Quote Endpoint
 
 | column name   | data type     | details |
@@ -25,6 +40,7 @@ API URL: https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apik
 | `price`| float| not null|
 | `volume`| integer | not null |
 | `change`| float | not null |
-| `changePercent'| float | not null |
+| `changePercent`| float | not null |
 | `created_at`| datetime | not null |
 | `updated_at`| datetime | not null |
+
