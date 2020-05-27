@@ -1,4 +1,5 @@
 ### Alpha Advantage Quote Endpoint:
+API URL: https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=IBM&apikey=demo
 {
 
     "_id": "5ebca0a9f3e535f4f625a820",
